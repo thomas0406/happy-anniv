@@ -1,0 +1,18 @@
+{
+  "name": "Satu Tahun Kita · Hari Jadi",
+  "short_name": "Hari Jadi",
+  "description": "Undangan kecil untuk merayakan satu tahun cerita kita.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8f1",
+  "theme_color": "#fff8f1",
+  "icons": [
+    {
+      "src": "./flower.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

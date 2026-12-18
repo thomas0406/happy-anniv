@@ -12,22 +12,10 @@ const observer = new IntersectionObserver((entries) => {
 revealItems.forEach((item) => observer.observe(item));
 
 const heartButton = document.querySelector("#heartButton");
-const petals = document.querySelector(".petals");
 
 heartButton.addEventListener("click", () => {
-  for (let i = 0; i < 28; i += 1) {
-    const petal = document.createElement("span");
-    petal.className = "petal";
-    petal.textContent = i % 3 === 0 ? "♡" : "❀";
-    petal.style.left = `${Math.random() * 100}%`;
-    petal.style.fontSize = `${12 + Math.random() * 18}px`;
-    petal.style.animationDuration = `${2.6 + Math.random() * 2.4}s`;
-    petal.style.setProperty("--drift", `${-120 + Math.random() * 240}px`);
-    petals.appendChild(petal);
-    petal.addEventListener("animationend", () => petal.remove());
-  }
-
-  heartButton.innerHTML = "<span aria-hidden=\"true\">♥</span> Pelukan terkirim";
+  const message = "Sayang, satu tahun bersamamu adalah hadiah terindah dalam hidupku. Terima kasih selalu memilih kita dan membuat setiap hari terasa istimewa. Aku sayang kamu, hari ini, esok, dan seterusnya. Selamat hari jadi kita yang pertama! 💗";
+  window.location.href = `https://wa.me/?text=${encodeURIComponent(message)}`;
 });
 
 const anniversary = new Date();

@@ -1,13 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=web.html">
-  <title>Satu Tahun Kita · Undangan Hari Jadi</title>
+  <meta name="theme-color" content="#f8eee8">
+  <meta name="description" content="Merayakan satu tahun perjalanan cinta kita.">
+  <title>Satu Tahun Kita</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <p>Jika undangan tidak terbuka, <a href="web.html">buka undangan hari jadi</a>.</p>
-  <script>window.location.replace("web.html");</script>
+  <div class="petals" aria-hidden="true"></div>
+
+  <nav class="nav" aria-label="Navigasi utama">
+    <a class="brand" href="#beranda"><span class="brand-heart">♥</span> Satu Tahun Kita</a>
+    <div class="nav-links">
+      <a href="#cerita">Cerita</a>
+      <a href="#kenangan">Kenangan</a>
+      <a href="#pesan">Pesan</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Hari Jadi Pertama · 18 Desember 2025</p>
+        <h1>Satu tahun<br><em>bersamamu.</em></h1>
+        <p class="intro">365 hari, ribuan cerita, dan satu alasan yang selalu sama: aku memilihmu, hari demi hari.</p>
+        <a class="button" href="#cerita">Mulai perjalanan <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Ilustrasi hari jadi">
+        <div class="orbit orbit-one">✦</div>
+        <div class="orbit orbit-two">♡</div>
+        <div class="portrait">
+          <span class="portrait-flower">❀</span>
+          <p>for us, always</p>
+        </div>
+        <div class="love-note">Masih ingin<br>bersamamu.</div>
+      </div>
+    </section>
+
+    <section class="quote reveal" aria-label="Ucapan cinta">
+      <span>“</span>
+      <p>Dalam waktu satu tahun, aku tidak hanya menemukan kebahagiaan.<br>Aku menemukan rumah dalam dirimu.</p>
+      <span>”</span>
+    </section>
+
+    <section class="social-strip" aria-label="Sorotan cerita">
+      <div class="story-ring reveal">
+        <div class="ring-avatar ring-one">01</div>
+        <span>Kita</span>
+      </div>
+      <div class="story-ring reveal">
+        <div class="ring-avatar ring-two">♡</div>
+        <span>Cinta</span>
+      </div>
+      <div class="story-ring reveal">
+        <div class="ring-avatar ring-three">365</div>
+        <span>Hari</span>
+      </div>
+      <div class="story-ring reveal">
+        <div class="ring-avatar ring-four">∞</div>
+        <span>Selamanya</span>
+      </div>
+    </section>
+
+    <section class="story section" id="cerita">
+      <header class="section-heading reveal">
+        <p class="eyebrow">Bagian pertama</p>
+        <h2>Satu tahun, banyak cerita</h2>
+      </header>
+
+      <div class="story-grid">
+        <article class="story-card reveal">
+          <span class="number">01</span>
+          <h3>Awal yang sederhana</h3>
+          <p>Mulai dari obrolan kecil, jadi rutinitas yang paling aku tunggu.</p>
+        </article>
+        <article class="story-card reveal">
+          <span class="number">02</span>
+          <h3>Rasa yang tumbuh</h3>
+          <p>Nyaman tidak selalu datang tiba-tiba. Kadang tumbuh sedikit demi sedikit.</p>
+        </article>
+        <article class="story-card reveal">
+          <span class="number">03</span>
+          <h3>Pilihan untuk terus</h3>
+          <p>Di setiap hari, kita belajar, memahami, dan memilih satu sama lain lagi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="memories section" id="kenangan">
+      <header class="section-heading reveal">
+        <p class="eyebrow">Dalam angka</p>
+        <h2>Yang terasa kecil,<br>namun berarti</h2>
+      </header>
+
+      <div class="stats">
+        <div class="stat reveal"><strong id="days">365</strong><span>hari bersama</span></div>
+        <div class="stat reveal"><strong>∞</strong><span>kenangan dibuat</span></div>
+        <div class="stat reveal"><strong>1</strong><span>tujuan: kita</span></div>
+      </div>
+
+      <div class="countdown reveal" aria-label="Hitung mundur hari jadi">
+        <div class="countdown-copy">
+          <p class="eyebrow">Menuju bab berikutnya</p>
+          <h3>Hari istimewa kita</h3>
+        </div>
+        <div class="time-grid">
+          <div><strong id="countdownDays">00</strong><span>Hari</span></div>
+          <div><strong id="countdownHours">00</strong><span>Jam</span></div>
+          <div><strong id="countdownMinutes">00</strong><span>Menit</span></div>
+          <div><strong id="countdownSeconds">00</strong><span>Detik</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="message section" id="pesan">
+      <div class="letter reveal">
+        <p class="eyebrow">Untuk kamu</p>
+        <h2>Terima kasih sudah menjadi<br>bagian terbaik dariku.</h2>
+        <p>Terima kasih untuk tawa yang membuat hariku ringan, untuk kesabaran yang menguatkan kita, dan untuk cinta yang terus memilih bertumbuh.</p>
+        <p>Semoga tahun ini bukan hanya kelanjutan cerita, tetapi awal dari banyak momen indah yang akan kita simpan bersama.</p>
+        <button class="heart-button" id="heartButton" type="button">
+          <span aria-hidden="true">♡</span> Kirim pelukan
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>18 · 12 · 2025 — selamanya</p>
+  </footer>
+
+  <script src="./script.js"></script>
 </body>
 </html>
